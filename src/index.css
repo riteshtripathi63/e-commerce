@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* ✅ Keep typography but REMOVE color */
+h1,
+h2 {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 500;
+}
+
+/* Optional basic reset */
+body {
+  margin: 0;
+}
